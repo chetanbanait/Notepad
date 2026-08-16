@@ -13,10 +13,6 @@ import javax.swing.UIManager;
 import javax.swing.UIManager.LookAndFeelInfo;
 import javax.swing.filechooser.FileNameExtensionFilter;
 
-/**
- *
- * @author CHETAN BANAIT
- */
 public class Notepad extends javax.swing.JFrame {
     private int hour=0;
     private String text = "",textToSearch = "";
